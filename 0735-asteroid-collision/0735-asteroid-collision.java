@@ -15,9 +15,11 @@ class Solution {
                     nums[i] = 0;
                     break;
                 }
-                else {
+                else if(st.peek()<0&&nums[i]>0) {
+                     if (Math.abs(st.peek()) > nums[i]){
                     nums[i] = 0;
                     break;
+                     }
                 }
             }
 
