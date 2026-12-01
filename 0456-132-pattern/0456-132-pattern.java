@@ -15,12 +15,13 @@ class Solution {
         int store=Integer.MIN_VALUE;;
         Deque<Integer>st=new ArrayDeque<>();
         for(int i=nums.length-1;i>=0;i--){
-            if(nums[i] < store){
-                return true;
-            }
+           
 
             while(!st.isEmpty()&&nums[i]>st.peek()){
                 store=st.pop();
+            }
+             if(nums[i] < store){
+                return true;
             }
             
             st.push(nums[i]);
