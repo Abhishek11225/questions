@@ -1,63 +1,34 @@
 class Solution {
     public int[] maxSlidingWindow(int[] nums, int k) {
-        // ArrayList<Integer>ans=new ArrayList<>();
-        // ArrayList<Integer>window=new ArrayList<>();
-        // int max=nums[0];
+        // n-k+1
+        int n=nums.length;
+        int ans[]=new int [n-k+1];
+        int index=0;
+        Deque<Integer>q=new ArrayDeque<>();
 
-        // for(int i=0;i<k;i++){
-        //     window.add(nums[i]);
-        //     max=Math.max(max,nums[i]);
-        // }
-        // ans.add(max);
-        // for(int j=k;j<nums.length;j++){
-        //     window.add(nums[j]);
-        //     window.remove(Integer.valueOf(nums[j-k]));
-            
-        //    max= window.get(0);
-        //     // for(int x=0;x<window.size();x++){
-        //     // max=math.max max nums (x)
-        //     // }
-        //     for(int x:window){
-        //         max=Math.max(max,x);
-        //     }
+        for(int i=0;i<k;i++){
 
-        //     ans.add(max);
-        // }
-        
-        //  int[] result=new int[ans.size()];
-        //  for(int f=0;f<ans.size();f++){
-        //     result[f]=ans.get(f);
-        //  }
-        //  return result;
-
-         Deque<Integer> deque = new ArrayDeque<>();
-        int[] result = new int[nums.length - k + 1];
-
-        int j = 0;
-
-        for(int i = 0; i < nums.length; i++) {
-
-            // Remove elements outside the window
-            if(!deque.isEmpty() && deque.peekFirst() <= i - k) {
-                deque.pollFirst();
+            while(!q.isEmpty()&&nums[i]>nums[q.peekLast()]){
+                q.pollLast();
             }
-
-            // Remove smaller elements
-            while(!deque.isEmpty() &&
-                  nums[deque.peekLast()] <= nums[i]) {
-                deque.pollLast();
-            }
-
-            // Add current index
-            deque.offerLast(i);
-
-            // Start storing answers when window reaches k
-            if(i >= k - 1) {
-                result[j++] = nums[deque.peekFirst()];
-            }
+            q.offerLast(i);
         }
+        ans[index]=nums[q.peekFirst()];
+        index++;
 
-        return result;
+        for(int i=k;i<nums.length;i++){
+            while(!q.isEmpty()&&i-k>=q.peekFirst()){
+                q.pollFirst();
+            }
+              while(!q.isEmpty()&&nums[i]>nums[q.peekLast()]){
+                q.pollLast();
+            }
+            q.offerLast(i);
+             ans[index]=nums[q.peekFirst()];
+        index++;
 
+        }
+        return ans;
+        
     }
 }
