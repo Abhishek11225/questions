@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0166-fraction-to-recurring-decimal](https://github.com/Abhishek11225/questions/tree/master/0166-fraction-to-recurring-decimal) |
 | [0169-majority-element](https://github.com/Abhishek11225/questions/tree/master/0169-majority-element) |
 | [0187-repeated-dna-sequences](https://github.com/Abhishek11225/questions/tree/master/0187-repeated-dna-sequences) |
+| [0202-happy-number](https://github.com/Abhishek11225/questions/tree/master/0202-happy-number) |
 | [0219-contains-duplicate-ii](https://github.com/Abhishek11225/questions/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/Abhishek11225/questions/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Abhishek11225/questions/tree/master/0347-top-k-frequent-elements) |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Abhishek11225/questions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Abhishek11225/questions/tree/master/0166-fraction-to-recurring-decimal) |
 | [0172-factorial-trailing-zeroes](https://github.com/Abhishek11225/questions/tree/master/0172-factorial-trailing-zeroes) |
+| [0202-happy-number](https://github.com/Abhishek11225/questions/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Abhishek11225/questions/tree/master/0204-count-primes) |
 | [0367-valid-perfect-square](https://github.com/Abhishek11225/questions/tree/master/0367-valid-perfect-square) |
 | [0445-add-two-numbers-ii](https://github.com/Abhishek11225/questions/tree/master/0445-add-two-numbers-ii) |
@@ -366,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Abhishek11225/questions/tree/master/0141-linked-list-cycle) |
 | [0148-sort-list](https://github.com/Abhishek11225/questions/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Abhishek11225/questions/tree/master/0160-intersection-of-two-linked-lists) |
+| [0202-happy-number](https://github.com/Abhishek11225/questions/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/Abhishek11225/questions/tree/master/0234-palindrome-linked-list) |
 | [0349-intersection-of-two-arrays](https://github.com/Abhishek11225/questions/tree/master/0349-intersection-of-two-arrays) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Abhishek11225/questions/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -406,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Abhishek11225/questions/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/Abhishek11225/questions/tree/master/0202-happy-number) |
 ## Simulation
 |  |
 | ------- |
