@@ -183,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Abhishek11225/questions/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/Abhishek11225/questions/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Abhishek11225/questions/tree/master/0032-longest-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/Abhishek11225/questions/tree/master/0043-multiply-strings) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Abhishek11225/questions/tree/master/0166-fraction-to-recurring-decimal) |
 | [0187-repeated-dna-sequences](https://github.com/Abhishek11225/questions/tree/master/0187-repeated-dna-sequences) |
 | [0242-valid-anagram](https://github.com/Abhishek11225/questions/tree/master/0242-valid-anagram) |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Abhishek11225/questions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Abhishek11225/questions/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Abhishek11225/questions/tree/master/0013-roman-to-integer) |
+| [0043-multiply-strings](https://github.com/Abhishek11225/questions/tree/master/0043-multiply-strings) |
 | [0066-plus-one](https://github.com/Abhishek11225/questions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Abhishek11225/questions/tree/master/0069-sqrtx) |
 | [0149-max-points-on-a-line](https://github.com/Abhishek11225/questions/tree/master/0149-max-points-on-a-line) |
@@ -413,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/Abhishek11225/questions/tree/master/0043-multiply-strings) |
 | [0735-asteroid-collision](https://github.com/Abhishek11225/questions/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/Abhishek11225/questions/tree/master/0844-backspace-string-compare) |
 | [0946-validate-stack-sequences](https://github.com/Abhishek11225/questions/tree/master/0946-validate-stack-sequences) |
