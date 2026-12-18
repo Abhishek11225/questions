@@ -361,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0086-partition-list](https://github.com/Abhishek11225/questions/tree/master/0086-partition-list) |
 | [0092-reverse-linked-list-ii](https://github.com/Abhishek11225/questions/tree/master/0092-reverse-linked-list-ii) |
 | [0141-linked-list-cycle](https://github.com/Abhishek11225/questions/tree/master/0141-linked-list-cycle) |
+| [0143-reorder-list](https://github.com/Abhishek11225/questions/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/Abhishek11225/questions/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Abhishek11225/questions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/Abhishek11225/questions/tree/master/0206-reverse-linked-list) |
@@ -381,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Abhishek11225/questions/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/Abhishek11225/questions/tree/master/0021-merge-two-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Abhishek11225/questions/tree/master/0025-reverse-nodes-in-k-group) |
+| [0143-reorder-list](https://github.com/Abhishek11225/questions/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/Abhishek11225/questions/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Abhishek11225/questions/tree/master/0234-palindrome-linked-list) |
 ## Two Pointers
@@ -392,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/Abhishek11225/questions/tree/master/0061-rotate-list) |
 | [0086-partition-list](https://github.com/Abhishek11225/questions/tree/master/0086-partition-list) |
 | [0141-linked-list-cycle](https://github.com/Abhishek11225/questions/tree/master/0141-linked-list-cycle) |
+| [0143-reorder-list](https://github.com/Abhishek11225/questions/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/Abhishek11225/questions/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Abhishek11225/questions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/Abhishek11225/questions/tree/master/0202-happy-number) |
@@ -410,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Abhishek11225/questions/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Abhishek11225/questions/tree/master/0032-longest-valid-parentheses) |
+| [0143-reorder-list](https://github.com/Abhishek11225/questions/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Abhishek11225/questions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0225-implement-stack-using-queues](https://github.com/Abhishek11225/questions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Abhishek11225/questions/tree/master/0232-implement-queue-using-stacks) |
