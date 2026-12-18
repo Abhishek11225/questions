@@ -1,47 +1,47 @@
 class Solution {
-    public int minDays(int[] bloomDay, int m, int k) {
-   int start = Integer.MAX_VALUE;
-int end = Integer.MIN_VALUE;
-
-for (int day : bloomDay) {
-    start = Math.min(start, day);
-    end = Math.max(end, day);
-}
+    public int minDays(int[] nums, int m, int k) {
+        int start=Integer.MAX_VALUE;
+        int end=Integer.MIN_VALUE;
         int ans=-1;
+
+        for(int i=0;i<nums.length;i++){
+            start=Math.min(start,nums[i]);
+            end=Math.max(end,nums[i]);
+        }
         while(start<=end){
             int mid=start+(end-start)/2;
 
-            if(isValid(mid,bloomDay,m,k)){
+            if(isvalid(mid,nums,k,m)){
                 ans=mid;
                 end=mid-1;
             }
             else{
                 start=mid+1;
             }
+            
         }
-        
-       return ans;
+        return ans;
     }
-    static boolean isValid(int mid,int[] bloomDay, int m, int k){
+    static boolean isvalid(int mid,int nums[],int k,int m){
         int count=0;
-        int bookey=0;
+        int book=0;
 
-        for(int i=0;i<bloomDay.length;i++){
-            if(bloomDay[i]<=mid){
+        for(int i=0;i<nums.length;i++){
+            if(nums[i]<=mid){
                 count++;
             
             if(count==k){
-                bookey++;
+                book++;
                 count=0;
+
             }
             }
             else{
                 count=0;
-
             }
             
         }
-        if(bookey>=m){
+        if(book>=m){
             return true;
         }
         return false;
