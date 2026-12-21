@@ -4,13 +4,14 @@ class Solution {
         int j=0;
         int max=0;
         int k=1;
+        int count=0;
         while(j<nums.length){
             if(nums[j]==0){
-                k--;
+                count++;
             }
-            while(k<0){
+            while(count>k){
                 if(nums[i]==0){
-                    k++;
+                    count--;
                 }
                 i++;
             }
