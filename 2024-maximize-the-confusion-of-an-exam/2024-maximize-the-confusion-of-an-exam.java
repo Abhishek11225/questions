@@ -98,18 +98,21 @@ class Solution {
         }
         int max=0;
 
-        if(countT>countF){
-            max=Math.max(max,findmax(ch,k,'T'));
+        // if(countT>countF){
+        //     max=Math.max(max,findmax(ch,k,'T'));
+        //     max=Math.max(max,findmax(ch,k,'F'));
+        // }
+        // else if(countT<countF){
+        //     max=Math.max(max,findmax(ch,k,'T'));
+        //     max=Math.max(max,findmax(ch,k,'F'));
+        // }
+        // else{
+        //     max=Math.max(max,findmax(ch,k,'T'));
+        //     max=Math.max(max,findmax(ch,k,'F'));
+        // }
+
+        max=Math.max(max,findmax(ch,k,'T'));
             max=Math.max(max,findmax(ch,k,'F'));
-        }
-        else if(countT<countF){
-            max=Math.max(max,findmax(ch,k,'T'));
-            max=Math.max(max,findmax(ch,k,'F'));
-        }
-        else{
-            max=Math.max(max,findmax(ch,k,'T'));
-            max=Math.max(max,findmax(ch,k,'F'));
-        }
         return max;
     }
     static int findmax(char[]ch,int k,char target){
