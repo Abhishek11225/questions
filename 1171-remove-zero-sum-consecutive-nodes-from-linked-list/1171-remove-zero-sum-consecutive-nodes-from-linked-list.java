@@ -2,6 +2,9 @@ class Solution {
     public ListNode removeZeroSumSublists(ListNode head) {
 
         if(head == null) return head;
+        if(head!=null&&head.next!=null&&head.val+head.next.val==0&&head.next.next==null){
+return head.next.next;
+        }
 
         ListNode dummy = new ListNode(0);
         dummy.next = head;
