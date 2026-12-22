@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/Abhishek11225/questions/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Abhishek11225/questions/tree/master/0930-binary-subarrays-with-sum) |
 | [1002-find-common-characters](https://github.com/Abhishek11225/questions/tree/master/1002-find-common-characters) |
+| [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/Abhishek11225/questions/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
 | [1695-maximum-erasure-value](https://github.com/Abhishek11225/questions/tree/master/1695-maximum-erasure-value) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Abhishek11225/questions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Abhishek11225/questions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -383,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0725-split-linked-list-in-parts](https://github.com/Abhishek11225/questions/tree/master/0725-split-linked-list-in-parts) |
 | [0876-middle-of-the-linked-list](https://github.com/Abhishek11225/questions/tree/master/0876-middle-of-the-linked-list) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Abhishek11225/questions/tree/master/1019-next-greater-node-in-linked-list) |
+| [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/Abhishek11225/questions/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
 | [1472-design-browser-history](https://github.com/Abhishek11225/questions/tree/master/1472-design-browser-history) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Abhishek11225/questions/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Abhishek11225/questions/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
