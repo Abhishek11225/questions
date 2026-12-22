@@ -1,23 +1,29 @@
 class Solution {
     public String[] findRestaurant(String[] list1, String[] list2) {
+        HashMap<String,Integer>map=new HashMap<>();
         int min=Integer.MAX_VALUE;
-       ArrayList<String> ans = new ArrayList<>();
+
         for(int i=0;i<list1.length;i++){
-            for(int j=0;j<list2.length;j++){
-                if(list1[i].equals(list2[j])){
-                   if (i + j < min) {
-                        min = i + j;
-                        ans.clear();
-                        ans.add(list1[i]);
-                   }
-                          else if(i + j == min) {
-                        ans.add(list1[i]);
-                    }
-                    
-                   
-                }
-            }
+            map.put(list1[i],i);
         }
-        return ans.toArray(new String[0]);
+        ArrayList<String>ans=new ArrayList<>();
+
+        for(int i=0;i<list2.length;i++){
+            if(map.containsKey(list2[i])){
+               if( map.get(list2[i])+i<min){
+                min=map.get(list2[i])+i;
+                ans.clear();
+                ans.add(list2[i]);
+               }
+               else if(map.get(list2[i])+i==min){
+
+                ans.add(list2[i]);
+
+               }
+            }
+           
+
+        }
+       return ans.toArray(new String[0]);
     }
 }
