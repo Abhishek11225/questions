@@ -9,31 +9,31 @@ class Solution {
         // if arr[i-1]>arr[i]
         // if(i==arr.length teh rue else false)
 
-        int i=1;
+int i=1;
+for(int j=i;j<arr.length;j++){
+    if(arr[i-1]<arr[i]){
+        i++;
+    }
+    else{
+        break;
+    }
+}
+if(i==1||i==arr.length){
+    return false;
+}
+while(i<arr.length){
+    if(arr[i-1]>arr[i]){
 
-        while(i<arr.length){
-            if(arr[i]>arr[i-1]){
-                i++;
-            }
-            else{
-                break;
-            }
-        }
-        if(i==1||i==arr.length){
-            return false;
-        }
-        while(i<arr.length){
-            if(arr[i-1]>arr[i]){
-                i++;
-            }
-            else{
-                return false;
-            }
-        }
-        if(i==arr.length){
-            return true;
-        }
-        return false;
+        i++;
+    }
+    else{
+        break;
+    }
+}
+if(i==arr.length){
+    return true;
+}
+return false;
         
     }
 }
