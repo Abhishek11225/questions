@@ -11,9 +11,9 @@ class Solution {
 
         Deque<Integer>st=new ArrayDeque<>();
        
-int store =0;
-        for(int i=0;i<nums.length;i++){
-            while(!st.isEmpty()&&nums[i]>=st.peek()){
+int store =Integer.MIN_VALUE;
+        for(int i=nums.length-1;i>=0;i--){
+            while(!st.isEmpty()&&nums[i]>st.peek()){
                 store=st.pop();
             }
             if(nums[i]<store){
