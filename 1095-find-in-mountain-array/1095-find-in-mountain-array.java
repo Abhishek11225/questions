@@ -22,11 +22,12 @@ while(start < end) {
     int a = MountainArray.get(mid);
     int b = MountainArray.get(mid + 1);
 
-    if(a < b) {
-        start = mid + 1;
+    if(a > b) {
+        end=mid;
+        
     }
     else {
-        end = mid;
+        start=mid+1;
     }
 }
 
