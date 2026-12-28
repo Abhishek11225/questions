@@ -25,6 +25,7 @@ class Solution {
 
         }
         ListNode curr=slow;
+        
 
         ListNode prev=null;
         ListNode forward=curr.next;
@@ -46,6 +47,7 @@ class Solution {
             }
             head=head.next;
             prev=prev.next;
+            // slow.next=null;
 
         }
         return true;
