@@ -11,19 +11,18 @@ class Solution {
         for(int i = 0; i < b; i++) {
             temp = temp.next;
         }
+ListNode op=temp.next;
 
-        ListNode op = temp.next;
+curr.next=list2;
 
-        curr.next = list2;
+ListNode aage=list2;
 
-        ListNode aage = list2;
+while(aage.next!=null){
+    aage=aage.next;
+}
+aage.next=op;
 
-        while(aage.next != null) {
-            aage = aage.next;
-        }
+return list1;
 
-        aage.next = op;
-
-        return list1;
     }
 }
