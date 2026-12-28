@@ -1,30 +1,32 @@
 class Solution {
-    public int maxSatisfied(int[] customers, int[] grumpy, int minutes) {
+    public int maxSatisfied(int[] nums, int[] grumpy, int k) {
+        // max 1 ko 0 bna skte h 
 
-        int baseSum = 0;
-        int windowSum = 0;
-        int max = 0;
+        int i=0;
+        int j=0;
+        int sum=0;
+        int extra=0;
+        int max=0;
 
-        int i = 0;
-
-        for (int j = 0; j < customers.length; j++) {
-
-            if (grumpy[j] == 0) {
-                baseSum += customers[j];
-            } else {
-                windowSum += customers[j];
+        while(j<nums.length){
+            if(grumpy[j]==0){
+                sum+=nums[j];
             }
-
-            if (j - i + 1 > minutes) {
-                if (grumpy[i] == 1) {
-                    windowSum -= customers[i];
+            else{
+                extra+=nums[j];
+            }
+            while(j-i+1>k){
+               
+                if(grumpy[i]==1){
+                    extra-=nums[i];
+                    
                 }
                 i++;
             }
-
-            max = Math.max(max, windowSum);
+             max=Math.max(max,extra);
+            j++;
         }
 
-        return baseSum + max;
+return sum+max;
     }
 }
