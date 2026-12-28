@@ -47,9 +47,10 @@ class Solution {
             }
             head=head.next;
             prev=prev.next;
-            // slow.next=null;
+            
 
         }
+        slow.next=null;
         return true;
 
        }
