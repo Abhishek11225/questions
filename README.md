@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Abhishek11225/questions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Abhishek11225/questions/tree/master/0204-count-primes) |
 | [0219-contains-duplicate-ii](https://github.com/Abhishek11225/questions/tree/master/0219-contains-duplicate-ii) |
+| [0229-majority-element-ii](https://github.com/Abhishek11225/questions/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/Abhishek11225/questions/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/Abhishek11225/questions/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/Abhishek11225/questions/tree/master/0347-top-k-frequent-elements) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0187-repeated-dna-sequences](https://github.com/Abhishek11225/questions/tree/master/0187-repeated-dna-sequences) |
 | [0202-happy-number](https://github.com/Abhishek11225/questions/tree/master/0202-happy-number) |
 | [0219-contains-duplicate-ii](https://github.com/Abhishek11225/questions/tree/master/0219-contains-duplicate-ii) |
+| [0229-majority-element-ii](https://github.com/Abhishek11225/questions/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Abhishek11225/questions/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Abhishek11225/questions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Abhishek11225/questions/tree/master/0349-intersection-of-two-arrays) |
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Abhishek11225/questions/tree/master/0049-group-anagrams) |
 | [0148-sort-list](https://github.com/Abhishek11225/questions/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Abhishek11225/questions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Abhishek11225/questions/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Abhishek11225/questions/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Abhishek11225/questions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Abhishek11225/questions/tree/master/0349-intersection-of-two-arrays) |
@@ -346,12 +349,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Abhishek11225/questions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Abhishek11225/questions/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Abhishek11225/questions/tree/master/0347-top-k-frequent-elements) |
 | [0594-longest-harmonious-subsequence](https://github.com/Abhishek11225/questions/tree/master/0594-longest-harmonious-subsequence) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Abhishek11225/questions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Abhishek11225/questions/tree/master/0229-majority-element-ii) |
 ## Geometry
 |  |
 | ------- |
